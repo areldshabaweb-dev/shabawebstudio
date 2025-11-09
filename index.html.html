@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shaba WebStudio – Webdesign & Übersetzungen (DE/FR/EN)</title>
+  <meta name="description" content="Shaba WebStudio hilft KMU in der Schweiz mit modernem Webdesign, technischer Wartung und professionellen Übersetzungen (DE/FR/EN)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#ffffff;--fg:#0f172a;--muted:#64748b;--primary:#111827;--accent:#2563eb;--card:#f8fafc;--border:#e5e7eb;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--fg);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;}
+    a{color:var(--accent);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .container{max-width:1080px;margin:0 auto;padding:24px}
+    header{position:sticky;top:0;background:rgba(255,255,255,.9);backdrop-filter:saturate(180%) blur(10px);border-bottom:1px solid var(--border);z-index:50}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{font-weight:700;letter-spacing:.2px}
+    .nav a.btn{padding:10px 14px;border:1px solid var(--border);border-radius:12px;}
+    .hero{padding:72px 0}
+    .hero h1{font-size:clamp(28px,5vw,44px);line-height:1.1;margin:0 0 12px}
+    .hero p{font-size:clamp(16px,2.4vw,20px);color:var(--muted);max-width:800px}
+    .cta{display:inline-flex;align-items:center;gap:10px;margin-top:22px;padding:14px 18px;border-radius:14px;background:var(--fg);color:#fff;border:1px solid #000}
+    .cta:hover{opacity:.92;text-decoration:none}
+    .grid{display:grid;gap:18px}
+    @media(min-width:720px){.grid-2{grid-template-columns:1fr 1fr}.grid-3{grid-template-columns:repeat(3,1fr)}}
+    section{padding:40px 0}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:20px}
+    .card h3{margin:0 0 8px}
+    .list{margin:0;padding:0 0 0 18px}
+    .pill{display:inline-block;font-size:13px;color:var(--muted);border:1px solid var(--border);padding:6px 10px;border-radius:999px}
+    footer{border-top:1px solid var(--border);padding:28px 0;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">Shaba WebStudio</div>
+      <nav style="display:flex;gap:10px;align-items:center">
+        <a href="#leistungen" class="btn">Leistungen</a>
+        <a href="#about" class="btn">Über mich</a>
+        <a href="#kontakt" class="btn">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <span class="pill">Webdesign · Wartung · Übersetzungen (DE/FR/EN)</span>
+        <h1>Websites & Übersetzungen, die wirken.</h1>
+        <p>Ich helfe kleinen Unternehmen in der Schweiz, ihre Website zu modernisieren, technisch abzusichern und professionell auf Französisch oder Englisch zu übersetzen – klar, schnell, bezahlbar.</p>
+        <a class="cta" href="#kontakt">Kostenlose Einschätzung anfragen</a>
+      </div>
+    </section>
+
+    <section id="leistungen">
+      <div class="container">
+        <h2 style="margin:0 0 14px">Leistungen</h2>
+        <p class="" style="color:var(--muted);max-width:760px">Zwei Schwerpunkte – sauber umgesetzt. Kombinierbar als Paket oder einzeln buchbar.</p>
+        <div class="grid grid-2" style="margin-top:18px">
+          <div class="card">
+            <h3>Webdesign & Website-Pflege</h3>
+            <ul class="list">
+              <li>Modernisierung veralteter Websites (mobilfreundlich)</li>
+              <li>Technische Wartung, Backups & Sicherheit (SSL)</li>
+              <li>Performance-Tuning & kleine Content-Updates</li>
+              <li>Monatliche Betreuung auf Wunsch</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Übersetzungen & Lokalisierung (DE/FR/EN)</h3>
+            <ul class="list">
+              <li>Professionelle Website-Übersetzungen</li>
+              <li>Lokalisierung für den Schweizer Markt</li>
+              <li>Tonalität & Fachbegriffe passend zur Branche</li>
+              <li>SEO‑Texte in der Zielsprache</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="grid grid-3" style="margin-top:18px">
+          <div class="card"><strong>Kleine Website</strong><br/>3–5 Seiten, Start in wenigen Tagen</div>
+          <div class="card"><strong>Relaunch</strong><br/>Frisches Design + Technik‑Update</div>
+          <div class="card"><strong>Mehrsprachig</strong><br/>FR/EN als eigene Sprachversion</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <h2 style="margin:0 0 14px">Über mich</h2>
+        <div class="card">
+          <p>Hey! Ich bin Areld Shaba aus der Schweiz. Ich mag Technik, Sprachen und klares Design – darum helfe ich KMU, ihre Online‑Auftritte moderner, sicherer und mehrsprachig zu machen. Ich arbeite pragmatisch, transparent und erkläre alles verständlich.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontakt">
+      <div class="container">
+        <h2 style="margin:0 0 14px">Kontakt</h2>
+        <div class="card">
+          <p>Haben Sie eine Website, die ein Update braucht – oder möchten Sie Ihre Seite auf Französisch oder Englisch anbieten? Schreiben Sie mir, ich antworte fix.</p>
+          <p><strong>E‑Mail:</strong> <a href="mailto:areld.shaba.web@gmail.com">areld.shaba.web@gmail.com</a></p>
+          <p style="margin:0"><a class="cta" href="mailto:areld.shaba.web@gmail.com?subject=Anfrage%20Shaba%20WebStudio&body=Hallo%20Areld,%20wir%20h%C3%A4tten%20kurz%20eine%20Frage%20zu%20unserer%20Website%20/%20%C3%9Cbersetzung.">Jetzt unverbindlich anfragen</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      © 2025 Shaba WebStudio · Web & Übersetzungen (DE/FR/EN)
+    </div>
+  </footer>
+</body>
+</html>
